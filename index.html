@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيدلية Alpha</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <!-- Language Switcher -->
+    <div class="lang-switcher">
+        <button id="langBtn" class="lang-btn">
+            <span class="lang-text-ar">English</span>
+            <span class="lang-text-en" style="display: none;">العربية</span>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1 data-ar="صيدلية Alpha" data-en="Alpha Pharmacy">صيدلية Alpha</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title" data-ar="مرحباً بكم في صيدلية Alpha" data-en="Welcome to Alpha Pharmacy">مرحباً بكم في صيدلية Alpha</h2>
+            <p class="hero-subtitle" data-ar="نقدم لكم أفضل الخدمات الصحية" data-en="We provide the best healthcare services">نقدم لكم أفضل الخدمات الصحية</p>
+        </div>
+    </section>
+
+    <!-- Medicine Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <h3 class="section-title" data-ar="ابحث عن الدواء" data-en="Search for Medicine">ابحث عن الدواء</h3>
+            <div class="search-box">
+                <input type="text" id="medicineSearch" class="search-input" 
+                       data-ar-placeholder="ابحث عن اسم الدواء..." 
+                       data-en-placeholder="Search for medicine name..."
+                       placeholder="ابحث عن اسم الدواء...">
+                <button class="search-btn" id="searchBtn">
+                    <span data-ar="بحث" data-en="Search">بحث</span>
+                </button>
+            </div>
+            <div id="searchResults" class="search-results"></div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="form-section">
+        <div class="container">
+            <h3 class="section-title" data-ar="طلب دواء أو رفع روشتة" data-en="Order Medicine or Upload Prescription">طلب دواء أو رفع روشتة</h3>
+            
+            <form id="orderForm" class="order-form">
+                <div class="form-group">
+                    <label for="customerName" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                    <input type="text" id="customerName" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerAddress" data-ar="العنوان" data-en="Address">العنوان</label>
+                    <textarea id="customerAddress" name="address" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone" data-ar="رقم التواصل" data-en="Phone Number">رقم التواصل</label>
+                    <input type="tel" id="customerPhone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="medicineName" data-ar="اسم الدواء (اختياري)" data-en="Medicine Name (Optional)">اسم الدواء (اختياري)</label>
+                    <input type="text" id="medicineName" name="medicine">
+                </div>
+
+                <div class="form-group">
+                    <label for="prescriptionUpload" data-ar="رفع الروشتة (اختياري)" data-en="Upload Prescription (Optional)">رفع الروشتة (اختياري)</label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="prescriptionUpload" name="prescription" accept="image/*,application/pdf">
+                        <label for="prescriptionUpload" class="file-upload-label">
+                            <span class="file-upload-text" data-ar="اختر ملف" data-en="Choose File">اختر ملف</span>
+                            <span class="file-upload-icon">📎</span>
+                        </label>
+                        <span id="fileName" class="file-name"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes" data-ar="ملاحظات إضافية (اختياري)" data-en="Additional Notes (Optional)">ملاحظات إضافية (اختياري)</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span data-ar="إرسال الطلب عبر الواتساب" data-en="Send Order via WhatsApp">إرسال الطلب عبر الواتساب</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-ar="© 2024 صيدلية Alpha. جميع الحقوق محفوظة." data-en="© 2024 Alpha Pharmacy. All rights reserved.">© 2024 صيدلية Alpha. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
